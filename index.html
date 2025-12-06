@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Omega X</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1>Omega X</h1>
+    <button id="themeToggle" class="theme-btn">🌙</button>
+  </header>
+
+  <main class="main">
+    <section class="video-wrap">
+      <div id="overlayStatus" class="overlay">Desconectado</div>
+      <video id="remoteVideo" autoplay playsinline></video>
+    </section>
+
+    <div class="controls">
+      <button id="connectBtn" class="btn primary">Conectar</button>
+      <button id="nextBtn" class="btn" disabled>Siguiente</button>
+      <button id="leaveBtn" class="btn danger" disabled>Salir</button>
+    </div>
+
+    <section class="chat-area">
+      <div id="messages" class="messages"></div>
+
+      <div class="chat-input">
+        <input id="messageInput" placeholder="Escribe un mensaje..." />
+        <button id="sendBtn" class="btn small">Enviar</button>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="server-line">Servidor: <span id="serverUrlEl"></span></div>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
